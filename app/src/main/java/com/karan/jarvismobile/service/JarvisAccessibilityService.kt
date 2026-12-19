@@ -67,7 +67,7 @@ class JarvisAccessibilityService : AccessibilityService() {
                         isClickable -> "BTN"
                         else -> "TXT"
                     }
-                    sb.appendLine("[$role] "${label.take(60)}" @($cx,$cy)")
+                    sb.appendLine("[$role] (${label.take(60)}) @($cx,$cy)")
                     count++
                 }
             }
