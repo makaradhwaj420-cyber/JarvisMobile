@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0A0E17"
+    android:padding="18dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="JARVIS MOBILE AI"
+            android:textColor="#00E5FF"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.08" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Local Full-Control Android AI Agent"
+            android:textColor="#8FA3BF"
+            android:textSize="14sp" />
+
+        <!-- Status Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="1. Permissions Setup"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Checking permissions..."
+                android:textColor="#B0C4DE"
+                android:textSize="13sp"
+                android:lineSpacingExtra="4dp" />
+
+            <Button
+                android:id="@+id/btnEnableAccessibility"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:backgroundTint="#1E293B"
+                android:text="Enable Accessibility (Full Control)"
+                android:textColor="#00E5FF" />
+
+            <Button
+                android:id="@+id/btnEnableOverlay"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:backgroundTint="#1E293B"
+                android:text="Enable Floating Overlay Permission"
+                android:textColor="#00E5FF" />
+
+            <Button
+                android:id="@+id/btnGrantCorePermissions"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:backgroundTint="#1E293B"
+                android:text="Grant Mic, Call, Contacts &amp; SMS Permissions"
+                android:textColor="#00E5FF" />
+        </LinearLayout>
+
+        <!-- AI Brain Settings Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="2. AI Brain Setup (Free API ya Local)"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <RadioGroup
+                android:id="@+id/rgProvider"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="vertical">
+
+                <RadioButton
+                    android:id="@+id/rbGroq"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Groq (Free &amp; Super Fast - Llama 3.3 70B)"
+                    android:textColor="#E2E8F0" />
+
+                <RadioButton
+                    android:id="@+id/rbGemini"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Google Gemini API (Free - Gemini 2.5 Flash)"
+                    android:textColor="#E2E8F0" />
+
+                <RadioButton
+                    android:id="@+id/rbLocal"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Local Termux Server (127.0.0.1:8080 Offline)"
+                    android:textColor="#E2E8F0" />
+            </RadioGroup>
+
+            <EditText
+                android:id="@+id/etApiKey"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="#0D1322"
+                android:hint="Paste API Key (Local mode mein khali chhodein)"
+                android:inputType="textPassword"
+                android:padding="12dp"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#64748B"
+                android:textSize="14sp" />
+
+            <EditText
+                android:id="@+id/etCustomUrl"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="#0D1322"
+                android:hint="Local URL (default: http://127.0.0.1:8080/v1/chat/completions)"
+                android:inputType="textUri"
+                android:padding="12dp"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#64748B"
+                android:textSize="13sp" />
+
+            <Button
+                android:id="@+id/btnSaveConfig"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:backgroundTint="#7C4DFF"
+                android:text="Save AI Settings"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+        <!-- Launch Floating Jarvis -->
+        <Button
+            android:id="@+id/btnStartOverlay"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#00E5FF"
+            android:text="START JARVIS FLOATING AGENT"
+            android:textColor="#0A0E17"
+            android:textStyle="bold"
+            android:textSize="15sp" />
+
+        <Button
+            android:id="@+id/btnStopOverlay"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#2B1420"
+            android:text="STOP FLOATING AGENT"
+            android:textColor="#FF5252" />
+
+        <!-- Quick Test Box -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:layout_marginBottom="32dp"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Example Commands Jo Aap De Sakte Hain:"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="• Open YouTube, search INDORE EXPLORER, subscribe it and play first video
+• Papa ko phone lagao
+• Torch on karo / Volume full karo
+• Subah 7 baje ka alarm laga do
+• WhatsApp kholo aur Rahul ko Hi bhejo
+• Settings khol kar Bluetooth on karo"
+                android:textColor="#94A3B8"
+                android:textSize="13sp"
+                android:lineSpacingExtra="5dp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

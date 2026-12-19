@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jarvis Mobile AI</string>
+    <string name="accessibility_description">Jarvis AI ko screen read karne aur aapke commands par tap, type, scroll aur app control karne ki permission deta hai.</string>
+</resources>
