@@ -46,8 +46,8 @@ object DeviceTools {
 
     fun makePhoneCall(context: Context, target: String): String {
         val cleaned = target.trim()
-        val phoneNumber = if (cleaned.matches(Regex("^[+0-9\s-]{7,}$"))) {
-            cleaned.replace(Regex("[\s-]"), "")
+        val phoneNumber = if (cleaned.matches(Regex("^[+0-9\\s-]{7,}$"))) {
+            cleaned.replace(Regex("[\\s-]"), "")
         } else {
             findContactPhone(context, cleaned)
         }
@@ -76,8 +76,8 @@ object DeviceTools {
         }
 
         val cleaned = target.trim()
-        val phoneNumber = if (cleaned.matches(Regex("^[+0-9\s-]{7,}$"))) {
-            cleaned.replace(Regex("[\s-]"), "")
+        val phoneNumber = if (cleaned.matches(Regex("^[+0-9\\s-]{7,}$"))) {
+            cleaned.replace(Regex("[\\s-]"), "")
         } else {
             findContactPhone(context, cleaned)
         }
@@ -182,7 +182,7 @@ object DeviceTools {
 
         context.contentResolver.query(uri, projection, selection, selectionArgs, null)?.use { cursor ->
             if (cursor.moveToFirst()) {
-                return cursor.getString(1)?.replace(Regex("[\s-]"), "")
+                return cursor.getString(1)?.replace(Regex("[\\s-]"), "")
             }
         }
         return null
