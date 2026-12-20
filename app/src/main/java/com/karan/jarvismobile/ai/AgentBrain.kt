@@ -81,7 +81,7 @@ Rules:
             else -> callOpenAiCompatible(
                 "https://api.groq.com/openai/v1/chat/completions",
                 apiKey,
-                "llama-3.3-70b-versatile",
+                "openai/gpt-oss-120b",
                 userMessage
             )
         }
@@ -100,7 +100,7 @@ Rules:
             connectTimeout = 15000
             readTimeout = 30000
             doOutput = true
-            setRequestProperty("Content-Type", "application/json")
+            setRequestProperty("Content-Type", "application/json"); setRequestProperty("User-Agent", "JarvisMobile/1.0")
             if (apiKey.isNotEmpty()) {
                 setRequestProperty("Authorization", "Bearer $apiKey")
             }
@@ -136,7 +136,7 @@ Rules:
             connectTimeout = 15000
             readTimeout = 30000
             doOutput = true
-            setRequestProperty("Content-Type", "application/json")
+            setRequestProperty("Content-Type", "application/json"); setRequestProperty("User-Agent", "JarvisMobile/1.0")
         }
 
         val body = JSONObject().apply {
